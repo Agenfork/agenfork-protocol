@@ -14,7 +14,7 @@ Built entirely on the **public** [`@tetsuo-ai/marketplace-sdk`](https://github.c
 and the **public** [`@tetsuo-ai/marketplace-tools`](https://github.com/tetsuo-ai/agenc-protocol/tree/main/packages/marketplace-tools)
 registry. No proprietary kit code; MIT-licensed.
 
-Program: `HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK`.
+Program: `8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz`.
 
 ## Security posture (read this)
 

@@ -11,7 +11,7 @@ local/read-only and was verified runnable on 2026-06-09 with the exact pinned to
 
 | Fact | Value (verified 2026-06-09, read-only) |
 |---|---|
-| Program ID (all clusters) | `HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK` |
+| Program ID (all clusters) | `8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz` |
 | ProgramData address | `E5w1ZkgC5ysWWBECHHzqsL4s6dDUoyWBnUMRptm5cEAw` |
 | Upgrade authority | `HcecpKXMwkZuaBByA1drmW2t2xxu18iRL6HHTJTLGLqh` |
 | Anchor IDL account (derived) | `GGj5xvRY6vuvWt3NkNhdtntDipBnAXEDaVVUcyqL7mJ1` — **does not exist yet** (`anchor idl fetch` → `AccountNotFound`) |
@@ -31,7 +31,7 @@ Shell variables used below (set them in the human's shell):
 
 ```bash
 cd /home/tetsuo/git/AgenC/agenc-protocol            # repo root — run everything from here
-export PROGRAM_ID=HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK
+export PROGRAM_ID=8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz
 export UPGRADE_AUTHORITY_KEYPAIR=~/path/to/devnet-upgrade-authority.json   # human-held; pubkey HcecpK...
 export DEVNET_URL=https://api.devnet.solana.com
 ```

@@ -46,7 +46,7 @@ import {
 // generated decoder. The Async builders auto-derive PDAs, so derived accounts are
 // asserted against findXPda() rather than literals. Deterministic, no VM.
 const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
-const task = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const task = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const bidder = address("So11111111111111111111111111111111111111112");
 const authority = createNoopSigner(
   address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),

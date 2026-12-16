@@ -11,7 +11,7 @@ CreatorReview settlement, close/rate cleanup, and payout routing. Built on
 - **Ergonomic facade** — friendly, named entry points over the generated core
   (`src/facade/`), exposed under the `facade` namespace.
 
-Program: `HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK`.
+Program: `8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz`.
 
 ## Install
 

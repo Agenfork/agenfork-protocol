@@ -37,7 +37,7 @@ const require = createRequire(
 const { Keypair, PublicKey } = require("@solana/web3.js");
 
 const PROGRAM_ID = new PublicKey(
-  "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
 );
 const SYSTEM_PROGRAM_ID = PublicKey.default;
 const MAINNET_GENESIS = "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d";

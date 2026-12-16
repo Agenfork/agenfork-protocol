@@ -22,7 +22,7 @@ import {
   replaceValidatorLaunchIntentFile,
 } from "./localnet-validator-launch.mjs";
 
-const PROGRAM_ID = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const PROGRAM_ID = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 const PROGRAM_SHA256 = "ab".repeat(32);
 const PROGRAM_SIZE = 2_284_496;
 

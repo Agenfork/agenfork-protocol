@@ -36,12 +36,12 @@ import {
 } from "../src/facade/verification.js";
 
 const AGENT = address(
-  "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
 ) as Address;
 const ATTESTOR = address(
   "So11111111111111111111111111111111111111112",
 ) as Address;
-const PROGRAM = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK" as Address;
+const PROGRAM = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz" as Address;
 const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
 
 function mutableSigner(initialAddress: Address): {

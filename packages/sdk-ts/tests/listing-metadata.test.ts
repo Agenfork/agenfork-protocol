@@ -35,7 +35,7 @@ import {
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SCHEMA_PATH = path.resolve(__dirname, "../schemas/listing-metadata.schema.json");
 
-const providerAgent = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const providerAgent = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const authority = createNoopSigner(
   address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
 );

@@ -193,7 +193,7 @@ export function fakeRpc(
               data: [toBase64(hit.data), "base64"],
               executable: false,
               lamports: 1_000_000n,
-              owner: "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+              owner: "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
               rentEpoch: 0n,
               space: BigInt(hit.data.length),
             },

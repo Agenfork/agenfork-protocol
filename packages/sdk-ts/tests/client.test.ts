@@ -1337,8 +1337,8 @@ describe("AgencError hydration shapes", () => {
 
   it("parses litesvm-style 'custom program error: 0x…' strings and keeps logs", () => {
     const logs = [
-      "Program HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK invoke [1]",
-      "Program HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK failed: custom program error: 0x1770",
+      "Program 8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz invoke [1]",
+      "Program 8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz failed: custom program error: 0x1770",
     ];
     const failure = new Error("Transaction failed: see logs") as Error & {
       logs: readonly string[];

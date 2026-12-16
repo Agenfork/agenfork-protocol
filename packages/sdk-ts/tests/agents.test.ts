@@ -48,7 +48,7 @@ function mutableSigner(initialAddress: Address): {
 // no VM — validates the generated builder + (later) the facade wiring against the IDL.
 describe("registerAgent (facade)", () => {
   const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
-  const agent = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const agent = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const protocolConfig = address("So11111111111111111111111111111111111111112");
   const authority = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
@@ -140,7 +140,7 @@ describe("registerAgent (facade)", () => {
 });
 
 describe("updateAgent (facade)", () => {
-  const agent = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const agent = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const authority = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
   );
@@ -180,7 +180,7 @@ describe("updateAgent (facade)", () => {
 });
 
 describe("deregisterAgent (facade)", () => {
-  const agent = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const agent = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const authority = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
   );
@@ -219,7 +219,7 @@ describe("deregisterAgent (facade)", () => {
 });
 
 describe("suspendAgent (facade)", () => {
-  const agent = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const agent = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const authority = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
   );
@@ -258,7 +258,7 @@ describe("suspendAgent (facade)", () => {
 });
 
 describe("unsuspendAgent (facade)", () => {
-  const agent = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const agent = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const authority = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
   );

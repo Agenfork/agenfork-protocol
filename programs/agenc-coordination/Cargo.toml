@@ -17,6 +17,9 @@ crate-type = ["cdylib"]
 # enabled explicitly for development builds.
 default = ["spl-token-rewards"]
 mainnet-canary = []
+# AgenFork: lets a devnet deployment open without the mainnet release stamp.
+# NEVER enable for a mainnet build.
+devnet-fork = []
 private-zk = []
 spl-token-rewards = [
     "anchor-spl",

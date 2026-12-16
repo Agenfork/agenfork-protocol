@@ -103,7 +103,7 @@ const {
 } = require("@solana/web3.js");
 const anchor = require("@coral-xyz/anchor");
 
-const PROGRAM_ID_STR = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const PROGRAM_ID_STR = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 if (process.env.PROGRAM_ID && process.env.PROGRAM_ID !== PROGRAM_ID_STR) {
   die(
     `PROGRAM_ID overrides are forbidden: this mainnet rail is pinned to ${PROGRAM_ID_STR}.`,

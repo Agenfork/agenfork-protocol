@@ -61,7 +61,7 @@ const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
 const TOKEN_PROGRAM = address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA");
 
 // Reusable valid base58 placeholders.
-const A1 = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const A1 = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const A2 = address("So11111111111111111111111111111111111111112");
 const A3 = address("SysvarRent111111111111111111111111111111111");
 const A4 = address("Stake11111111111111111111111111111111111111");

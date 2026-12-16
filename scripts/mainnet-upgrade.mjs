@@ -22,7 +22,7 @@
 //     live mainnet state read-only, prints the full ordered plan with REAL
 //     numbers (bytes, sha256, rent, SOL need, task count), and BROADCASTS NOTHING.
 //   * Broadcasting requires BOTH:  --execute  AND  a typed confirmation — you must
-//     type the program id (HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK) at the
+//     type the program id (8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz) at the
 //     prompt. (--yes-i-typed-the-program-id <id> may be supplied non-interactively.)
 //
 // KEY HANDLING
@@ -185,7 +185,7 @@ const { Connection, PublicKey } = require("@solana/web3.js");
 const bs58 = require("bs58").default ?? require("bs58");
 
 // ------------------------------------------------------------------ constants
-const PROGRAM_ID_STR = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const PROGRAM_ID_STR = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 const PROGRAM_ID = new PublicKey(PROGRAM_ID_STR);
 const SYSTEM_PROGRAM_ID = new PublicKey("11111111111111111111111111111111");
 const MAINNET_GENESIS = "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d";

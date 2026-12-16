@@ -1,0 +1,37 @@
+name: build-devnet
+on:
+  push:
+    branches: [agenfork, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+env:
+  AGAVE_VERSION: v4.1.0
+  AGAVE_INSTALL_INIT_SHA256: 47364bcbe524d8e5cb33eb64ed448d3d4ea8a8cc4d1073e04e04ef9e4c5abacb
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
+        with:
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@4cda84d5c5c54efe2404f9d843567869ab1699d4 # stable
+        with:
+          toolchain: 1.85.0
+      - name: Install checksum-pinned Agave tools
+        run: |
+          curl -sSfL --retry 3 "https://github.com/anza-xyz/agave/releases/download/${AGAVE_VERSION}/agave-install-init-x86_64-unknown-linux-gnu" -o "${RUNNER_TEMP}/agave-install-init"
+          echo "${AGAVE_INSTALL_INIT_SHA256}  ${RUNNER_TEMP}/agave-install-init" | sha256sum -c -
+          chmod +x "${RUNNER_TEMP}/agave-install-init"
+          "${RUNNER_TEMP}/agave-install-init" "${AGAVE_VERSION}"
+          echo "$HOME/.local/share/solana/install/active_release/bin" >> "$GITHUB_PATH"
+      - name: Unit tests
+        run: cargo test --lib --features devnet-fork --manifest-path programs/agenc-coordination/Cargo.toml
+      - name: Build the devnet program
+        run: cargo build-sbf --manifest-path programs/agenc-coordination/Cargo.toml --features devnet-fork
+      - uses: actions/upload-artifact@v4
+        with:
+          name: agenfork-devnet-program
+          path: programs/agenc-coordination/target/deploy/agenc_coordination.so
+          if-no-files-found: error

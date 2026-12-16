@@ -23,7 +23,7 @@ import {
 // and assert program address, account order, and that the encoded data round-trips through
 // the matching generated decoder. Deterministic, no VM.
 const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
-const task = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const task = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const party = address("So11111111111111111111111111111111111111112");
 const worker = address("Vote111111111111111111111111111111111111111");
 

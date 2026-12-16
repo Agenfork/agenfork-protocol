@@ -178,10 +178,10 @@ describe("log-line parsing edge cases", () => {
 
   it("ignores non-event log lines", () => {
     const logs = [
-      "Program HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK invoke [1]",
+      "Program 8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz invoke [1]",
       "Program log: Instruction: HireFromListing",
       "Program consumption: 12345 units remaining",
-      "Program HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK success",
+      "Program 8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz success",
     ];
     expect(parseAgencCoordinationEvents(logs)).toEqual([]);
     expect(decodeAgencEvent(logs)).toBeNull();

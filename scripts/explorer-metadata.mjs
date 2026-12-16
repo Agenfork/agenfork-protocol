@@ -43,7 +43,7 @@ const {
 } = require("@solana/web3.js");
 const execFile = promisify(execFileCallback);
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-export const PROGRAM_ID = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+export const PROGRAM_ID = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 export const PROGRAM_DATA = "E5w1ZkgC5ysWWBECHHzqsL4s6dDUoyWBnUMRptm5cEAw";
 export const UPGRADE_AUTHORITY_VAULT =
   "Cj9dWtovMaAsHUkCFqsEeP7GAS86DouqFerh86Qxtnuf";

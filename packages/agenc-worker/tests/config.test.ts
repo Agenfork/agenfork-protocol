@@ -21,7 +21,7 @@ import { formatDiagnosticError } from "../src/redact.js";
 
 const REQUIRED = { rpcUrl: "http://localhost:8899", walletPath: "/tmp/w.json" };
 const CREATOR_A = "11111111111111111111111111111111";
-const CREATOR_B = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const CREATOR_B = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 
 function writePrivate(file: string, body: string): void {
   writeFileSync(file, body, { mode: 0o600 });

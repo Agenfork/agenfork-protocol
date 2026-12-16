@@ -7,7 +7,7 @@ import {
   validateStarterSetupEnv,
 } from "../server/setup-check.js";
 
-const VALID_WALLET = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const VALID_WALLET = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 
 const VALID_ENV = {
   VITE_AGENC_NETWORK: "devnet",

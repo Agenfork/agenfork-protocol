@@ -44,7 +44,7 @@ const TOKEN_PROGRAM = address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA");
 const a = (s: string) => address(s);
 
 // A handful of distinct valid addresses.
-const TASK = a("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const TASK = a("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const AGENT = a("So11111111111111111111111111111111111111112");
 const CREATOR = a("BPFLoaderUpgradeab1e11111111111111111111111");
 const WORKER_AGENT = a("Stake11111111111111111111111111111111111111");

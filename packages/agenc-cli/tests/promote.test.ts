@@ -218,7 +218,7 @@ function readyInput(): PromoteInput {
       executableHash: reviewed.executableHash,
       releaseCommit: reviewed.sourceCommit,
       protocolConfigAddress: "DeBPkxhzE6MJr66HhEgcHBv5rBFoHWysb6uyK4skufUs",
-      protocolConfigOwner: "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+      protocolConfigOwner: "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
       protocolConfigDecoded: true,
       protocolPaused: false,
       protocolVersion: 1,
@@ -1166,7 +1166,7 @@ describe("gatherPromoteInputAsync", () => {
       const address = String(request.params[0]);
       commitments.push(request.params[1]);
       const isProgram =
-        address === "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+        address === "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
       const isProgramData = address === reviewed.programDataAddress;
       const bytes = isProgram
         ? program
@@ -1182,7 +1182,7 @@ describe("gatherPromoteInputAsync", () => {
               owner:
                 isProgram || isProgramData
                   ? "BPFLoaderUpgradeab1e11111111111111111111111"
-                  : "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+                  : "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
               data: [Buffer.from(bytes).toString("base64"), "base64"],
             },
           },

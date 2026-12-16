@@ -5,7 +5,7 @@
  * IDL can be found at `@tetsuo-ai/protocol/idl/agenc_coordination.json`.
  */
 export type AgencCoordination = {
-  "address": "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  "address": "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
   "metadata": {
     "name": "agencCoordination",
     "version": "0.1.0",

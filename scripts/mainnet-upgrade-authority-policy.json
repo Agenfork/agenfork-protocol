@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "network": "mainnet-beta",
   "genesisHash": "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
-  "programId": "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  "programId": "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
   "loaderProgramId": "BPFLoaderUpgradeab1e11111111111111111111111",
   "expectedProgramData": "E5w1ZkgC5ysWWBECHHzqsL4s6dDUoyWBnUMRptm5cEAw",
   "requiredState": "mutable",

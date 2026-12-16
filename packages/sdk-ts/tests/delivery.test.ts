@@ -21,7 +21,7 @@ import {
 } from "../src/delivery/index.js";
 import { bytesToHex } from "../src/values/index.js";
 
-const TASK_PDA = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const TASK_PDA = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 const PLAINTEXT = "the full deliverable: a 5000-word report + figures";
 
 describe("encrypt/decrypt round-trip — symmetric key (P7.2)", () => {

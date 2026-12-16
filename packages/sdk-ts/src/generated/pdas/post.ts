@@ -27,7 +27,7 @@ export async function findPostPda(
   config: { programAddress?: Address | undefined } = {},
 ): Promise<ProgramDerivedAddress> {
   const {
-    programAddress = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK" as Address<"HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK">,
+    programAddress = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz" as Address<"8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz">,
   } = config;
   return await getProgramDerivedAddress({
     programAddress,

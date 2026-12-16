@@ -47,7 +47,7 @@ const require = createRequire(
 const { PublicKey, SystemProgram } = require("@solana/web3.js");
 
 const PROGRAM_ID = new PublicKey(
-  "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
 );
 const TEST_ADDRESS = new PublicKey(
   "4tA32m8FRM1mVKTasuiEvbRksBJTGBvwF9jsT4WLM84n",
@@ -1039,7 +1039,7 @@ test("treasury boundary accepts only a live non-executable zero-data system acco
   assert.throws(
     () =>
       assertTreasuryAccountBoundary(treasury, {
-        owner: new PublicKey("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"),
+        owner: new PublicKey("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"),
         executable: false,
         data: Buffer.alloc(8),
       }),

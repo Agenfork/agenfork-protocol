@@ -17,7 +17,7 @@ const {
   Transaction,
   TransactionInstruction,
 } = require("@solana/web3.js");
-const programId = new PublicKey("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const programId = new PublicKey("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 function fixture() {
   const signer = Keypair.generate();
   const latest = {

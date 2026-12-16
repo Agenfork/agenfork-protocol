@@ -673,7 +673,7 @@ import {
 } from "../pdas";
 
 export const AGENC_COORDINATION_PROGRAM_ADDRESS =
-  "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK" as Address<"HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK">;
+  "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz" as Address<"8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz">;
 
 export enum AgencCoordinationAccount {
   AgentRegistration,
@@ -2562,7 +2562,7 @@ export function identifyAgencCoordinationInstruction(
 }
 
 export type ParsedAgencCoordinationInstruction<
-  TProgram extends string = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  TProgram extends string = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
 > =
   | ({
       instructionType: AgencCoordinationInstruction.AcceptBid;

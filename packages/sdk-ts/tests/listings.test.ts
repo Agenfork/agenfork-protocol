@@ -42,7 +42,7 @@ import {
 
 const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
 // Valid base58 placeholders for accounts the async builder does not derive.
-const providerAgent = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const providerAgent = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const creatorAgent = address("So11111111111111111111111111111111111111112");
 const authority = createNoopSigner(
   address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
@@ -452,7 +452,7 @@ describe("createServiceListing (facade)", () => {
 });
 
 describe("updateServiceListing (facade)", () => {
-  const listing = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const listing = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 
   it("assembles with the right program, account order, and round-trips its data", async () => {
     const specHash = new Uint8Array(32).fill(8);
@@ -513,7 +513,7 @@ describe("updateServiceListing (facade)", () => {
 });
 
 describe("setServiceListingState (facade)", () => {
-  const listing = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const listing = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 
   it("accepts a raw newState, with right program, account order, and data round-trip", async () => {
     const ix = await setServiceListingState({
@@ -581,7 +581,7 @@ describe("setServiceListingState (facade)", () => {
 });
 
 describe("hireFromListing (facade)", () => {
-  const listing = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const listing = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const creator = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
   );
@@ -856,7 +856,7 @@ describe("hireFromListing (facade)", () => {
 });
 
 describe("hireFromListingHumanless (facade)", () => {
-  const listing = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const listing = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   // The human visitor wallet — NO registered agent.
   const creator = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),

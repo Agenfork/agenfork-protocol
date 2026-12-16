@@ -7,13 +7,13 @@ seeds = true
 skip-lint = false
 
 [programs.localnet]
-agenc_coordination = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"
+agenc_coordination = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"
 
 [programs.devnet]
-agenc_coordination = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"
+agenc_coordination = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"
 
 [programs.mainnet]
-agenc_coordination = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"
+agenc_coordination = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"
 
 [registry]
 url = "https://api.apr.dev"

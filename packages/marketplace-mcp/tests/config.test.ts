@@ -53,12 +53,12 @@ describe("resolveMcpConfig: read transport", () => {
     const config = resolveMcpConfig({
       AGENC_INDEXER_URL: "https://marketplace.agenc.tech",
       AGENC_INDEXER_API_KEY: "sk-test",
-      AGENC_PROGRAM_ADDRESS: "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+      AGENC_PROGRAM_ADDRESS: "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
     });
     expect(config.indexerUrl).toBe("https://marketplace.agenc.tech");
     expect(config.indexerApiKey).toBe("sk-test");
     expect(config.programAddress).toBe(
-      "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+      "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
     );
   });
 

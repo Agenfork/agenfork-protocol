@@ -444,7 +444,7 @@ moderator]` + the listing mirror) so each attestor owns an exclusive record
   attestations signed by a registered, non-revoked `ModerationAttestor` are
   accepted alongside the global `moderation_authority`. Matches the mainnet
   program as upgraded 2026-07-02 (program
-  `HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK`).
+  `8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz`).
 - Breaking: Anchor 0.32 requires optional accounts to be present in the
   account list (as the program ID sentinel when unset), so sdk 0.6.x-built
   instructions are rejected (fail-closed) by the upgraded program, and 0.7.0

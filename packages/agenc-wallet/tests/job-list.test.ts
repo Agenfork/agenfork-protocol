@@ -40,7 +40,7 @@ function job(id: string, patch: Partial<JobRecord>): JobRecord {
     updatedAt: NOW,
     idempotencyKey: null,
     listing: "7Z9CYgQ4ytmGHW9a8qr998CiS6DJn7wdeWcCNQFBAGid",
-    providerAgent: "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+    providerAgent: "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
     title: "Haiku Writer",
     request: "A haiku.",
     acceptance: [],

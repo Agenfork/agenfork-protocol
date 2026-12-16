@@ -519,7 +519,7 @@ describe("MCP server: mutation prepare tools return UNSIGNED transactions", () =
       };
       // It is an UNSIGNED artifact: program + account metas + data, no signatures.
       expect(out.programAddress).toBe(
-        "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+        "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
       );
       expect(out.accounts.length).toBeGreaterThan(0);
       expect(out.dataBase64.length).toBeGreaterThan(0);

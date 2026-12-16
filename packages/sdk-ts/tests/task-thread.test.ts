@@ -46,7 +46,7 @@ const TASK_THREAD_VECTORS: { vectors: TaskThreadVector[] } = JSON.parse(
   readFileSync(VECTORS_PATH, "utf8"),
 ) as { vectors: TaskThreadVector[] };
 
-const TASK_PDA = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const TASK_PDA = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 
 function makeEnvelope(
   over: Partial<TaskThreadEnvelope> = {},

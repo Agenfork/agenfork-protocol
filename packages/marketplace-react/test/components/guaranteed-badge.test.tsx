@@ -27,7 +27,7 @@ import {
 afterEach(cleanup);
 
 const TASK_PDA = address("So11111111111111111111111111111111111111112");
-const BOND_PDA = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const BOND_PDA = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 
 const BADGE_TEXT = "Guaranteed: worker has 25% at stake";
 const DETAIL_TEXT =

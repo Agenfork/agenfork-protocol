@@ -39,7 +39,7 @@ compile_error!(
 
 use anchor_lang::prelude::*;
 
-declare_id!("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+declare_id!("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 
 #[cfg(any(feature = "mainnet-canary", feature = "spl-token-rewards"))]
 pub mod errors;

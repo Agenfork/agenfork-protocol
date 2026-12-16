@@ -66,7 +66,7 @@ function makeAccountRpc(data: Uint8Array | null) {
                   executable: false,
                   lamports: 1n,
                   owner:
-                    "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK" as Address,
+                    "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz" as Address,
                   rentEpoch: 0n,
                   space: BigInt(data.length),
                 },

@@ -13,7 +13,7 @@
         "ts": 4102444800,
         "v": 1,
         "role": "worker",
-        "taskPda": "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+        "taskPda": "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
         "parentHash": "abababababababababababababababababababababababababababababababab",
         "body": "Café — naïve façade · 日本語 · emoji 🚀 · \"quotes\" & <tags>",
         "attachments": [
@@ -27,7 +27,7 @@
           }
         ]
       },
-      "canonical": "{\"attachments\":[{\"hash\":\"cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd\",\"uri\":\"agenc://artifact/sha256/zeta\"},{\"hash\":\"efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef\",\"uri\":\"https://example.test/a.pdf\"}],\"body\":\"Café — naïve façade · 日本語 · emoji 🚀 · \\\"quotes\\\" & <tags>\",\"parentHash\":\"abababababababababababababababababababababababababababababababab\",\"role\":\"worker\",\"taskPda\":\"HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK\",\"ts\":4102444800,\"v\":1}",
+      "canonical": "{\"attachments\":[{\"hash\":\"cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd\",\"uri\":\"agenc://artifact/sha256/zeta\"},{\"hash\":\"efefefefefefefefefefefefefefefefefefefefefefefefefefefefefefefef\",\"uri\":\"https://example.test/a.pdf\"}],\"body\":\"Café — naïve façade · 日本語 · emoji 🚀 · \\\"quotes\\\" & <tags>\",\"parentHash\":\"abababababababababababababababababababababababababababababababab\",\"role\":\"worker\",\"taskPda\":\"8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz\",\"ts\":4102444800,\"v\":1}",
       "expectedHex": "cd03435f1d2f5d2ec7ff7b0636aa5b6a0fe04b89dfe69469cd2314e464471a00"
     },
     {
@@ -35,14 +35,14 @@
       "note": "First message in a thread: parentHash null, empty body, empty attachments array, small ts.",
       "envelope": {
         "v": 1,
-        "taskPda": "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+        "taskPda": "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
         "parentHash": null,
         "role": "buyer",
         "body": "",
         "attachments": [],
         "ts": 1
       },
-      "canonical": "{\"attachments\":[],\"body\":\"\",\"parentHash\":null,\"role\":\"buyer\",\"taskPda\":\"HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK\",\"ts\":1,\"v\":1}",
+      "canonical": "{\"attachments\":[],\"body\":\"\",\"parentHash\":null,\"role\":\"buyer\",\"taskPda\":\"8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz\",\"ts\":1,\"v\":1}",
       "expectedHex": "e7c36febc1b70ebcb0e53a560423080cc1000bd71ab7a8fa3ece2e69a95df17b"
     }
   ]

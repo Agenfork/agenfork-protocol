@@ -396,7 +396,7 @@ test("ledger launch cannot mint its own proof and keep requires exact artifact e
 });
 
 test("canonical program identity drift fails before lifecycle publication", () => {
-  const canonical = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+  const canonical = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
   assert.doesNotThrow(() =>
     assertCanonicalProgramIdentity(canonical, canonical),
   );

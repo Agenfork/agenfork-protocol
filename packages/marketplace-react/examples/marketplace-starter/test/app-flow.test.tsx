@@ -33,7 +33,7 @@ const PROVIDER_AGENT = address(
   "So11111111111111111111111111111111111111112",
 ) as Address;
 const BUYER = address(
-  "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
 ) as Address;
 const WORKER_AGENT = address(
   "4xTpJ4p76bAeggXoYywpCCNKfJspbuRzZ79R7zG6BfQB",

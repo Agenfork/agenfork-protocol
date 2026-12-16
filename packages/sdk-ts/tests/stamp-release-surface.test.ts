@@ -26,7 +26,7 @@ const A = {
     "Sysvar1nstructions1111111111111111111111111",
   ),
   authority: address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
-  changedAuthority: address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"),
+  changedAuthority: address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"),
   approvalA: address("E5AhdYwQJK5hnHKveTJ3abMcNqWZXVtDNHuugdxFPjn4"),
   approvalB: address("EFN2MEp3EduDRkn6x7h8NQX3Z9n2S8hwX1B8LUWDHgnx"),
 };

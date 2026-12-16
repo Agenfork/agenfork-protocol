@@ -5,7 +5,7 @@ import {
   snapshotOptionalAddress,
 } from "../src/values/options.js";
 
-const A = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const A = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const B = address("So11111111111111111111111111111111111111112");
 
 describe("OptionOrNullable intent snapshots", () => {

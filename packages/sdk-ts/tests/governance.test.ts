@@ -53,7 +53,7 @@ const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
 
 // Reusable valid base58 placeholder addresses.
 const A = {
-  proposal: address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"),
+  proposal: address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"),
   protocolConfig: address("So11111111111111111111111111111111111111112"),
   governanceConfig: address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
   state: address("Stake11111111111111111111111111111111111111"),
@@ -63,7 +63,7 @@ const A = {
   newTreasury: address("Sysvar1nstructions1111111111111111111111111"),
   agent: address("MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr"),
   task: address("Config1111111111111111111111111111111111111"),
-  ownerA: address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"),
+  ownerA: address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"),
   ownerB: address("So11111111111111111111111111111111111111112"),
 };
 

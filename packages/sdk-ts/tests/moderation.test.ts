@@ -70,7 +70,7 @@ function mutableSigner(initialAddress: Address): {
 describe("configureTaskModeration (generated instruction)", () => {
   const protocolConfig = address("So11111111111111111111111111111111111111112");
   const moderationConfig = address(
-    "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+    "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
   );
   const authority = createNoopSigner(
     address("TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"),
@@ -107,7 +107,7 @@ describe("recordTaskModeration (generated instruction)", () => {
   const moderationConfig = address(
     "So11111111111111111111111111111111111111112",
   );
-  const task = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const task = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const taskModeration = address(
     "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
   );
@@ -175,7 +175,7 @@ describe("recordListingModeration (generated instruction)", () => {
   const moderationConfig = address(
     "So11111111111111111111111111111111111111112",
   );
-  const listing = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const listing = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const listingModeration = address(
     "9WzDXwBbmkg8ZTbNMqUxvQRAyrZzDsGYdLVL9zYtAWWM",
   );
@@ -234,7 +234,7 @@ describe("moderation facade async transaction intent boundaries", () => {
   const changedSignerAddress = address(
     "Stake11111111111111111111111111111111111111",
   );
-  const subject = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const subject = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 
   it("binds configure authority before hostile whole-input reflection", async () => {
     const authority = mutableSigner(originalSignerAddress);
@@ -679,7 +679,7 @@ describe("revision 9 moderation wires (G and buyer-paid rent)", () => {
   const creator = createNoopSigner(
     address("Stake11111111111111111111111111111111111111"),
   );
-  const task = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+  const task = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
   const fields = {
     jobSpecHash: new Uint8Array(32).fill(3),
     status: 0,

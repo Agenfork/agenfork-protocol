@@ -38,7 +38,8 @@ fn legacy_surface_revision_write_allowed(surface_revision: u16) -> bool {
     #[cfg(not(feature = "mainnet-canary"))]
     {
         crate::instructions::migrate::is_valid_surface_revision(surface_revision)
-            && surface_revision != ProtocolConfig::SURFACE_REVISION_CURRENT
+            && (cfg!(feature = "devnet-fork")
+                || surface_revision != ProtocolConfig::SURFACE_REVISION_CURRENT)
     }
 }
 
@@ -143,6 +144,7 @@ mod tests {
     use super::*;
 
     #[test]
+    #[cfg(not(feature = "devnet-fork"))]
     fn legacy_path_cannot_establish_the_current_release_revision() {
         assert!(!legacy_surface_revision_write_allowed(
             ProtocolConfig::SURFACE_REVISION_CURRENT

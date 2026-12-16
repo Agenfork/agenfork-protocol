@@ -63,7 +63,7 @@ import {
 
 const SIGNER_WALLET = "11111111111111111111111111111111";
 const TASK_PDA = address("So11111111111111111111111111111111111111112");
-const WORKER_BOND_PDA = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const WORKER_BOND_PDA = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 
 function guaranteeFixture(overrides: Partial<TaskGuarantee> = {}): TaskGuarantee {
   return {

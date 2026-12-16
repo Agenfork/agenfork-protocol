@@ -225,7 +225,7 @@ it("validates the same terms before quoting and saving", async () => {
     { operatorFeeBps: 1 },
     { operatorFeeBps: 2001 },
     { operator: "bad" },
-    { operator: "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK", operatorFeeBps: 1 },
+    { operator: "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz", operatorFeeBps: 1 },
     { operator: "Stake11111111111111111111111111111111111111", operatorFeeBps: 1 },
     { operator: "SysvarC1ock11111111111111111111111111111111", operatorFeeBps: 1 },
     { tags: ["too long"] },

@@ -24,7 +24,7 @@ import {
 import { encodeListingTags } from "../src/values/index.js";
 
 const SYSTEM_PROGRAM = address("11111111111111111111111111111111");
-const good = address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK");
+const good = address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz");
 const sellerAgent = address("So11111111111111111111111111111111111111112");
 const sellerWallet = address("Vote111111111111111111111111111111111111111");
 const treasury = address("SysvarRent111111111111111111111111111111111");

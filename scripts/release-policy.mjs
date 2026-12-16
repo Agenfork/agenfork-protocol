@@ -14,7 +14,7 @@ import {
 } from "@solana/kit";
 import { verifyNpmProvenance } from "./verify-npm-provenance.mjs";
 
-export const PROGRAM_ID = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+export const PROGRAM_ID = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 export const MAINNET_GENESIS = "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d";
 export const UPGRADEABLE_LOADER = "BPFLoaderUpgradeab1e11111111111111111111111";
 export const EXPECTED_VERIFICATION_REPOSITORY =

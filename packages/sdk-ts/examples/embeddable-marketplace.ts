@@ -58,7 +58,7 @@ import {
 
 // Signers (would be real wallets / keypairs in production).
 const providerAuthority = createNoopSigner(
-  address("HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK"),
+  address("8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz"),
 );
 const buyerAuthority = createNoopSigner(
   address("So11111111111111111111111111111111111111112"),

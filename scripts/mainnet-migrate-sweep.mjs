@@ -51,7 +51,7 @@ const {
 } = require("@solana/web3.js");
 const anchor = require("@coral-xyz/anchor");
 
-const PROGRAM_ID_STR = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const PROGRAM_ID_STR = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 const PROGRAM_ID = new PublicKey(PROGRAM_ID_STR);
 const MAINNET_GENESIS = "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d";
 const SIZES = {

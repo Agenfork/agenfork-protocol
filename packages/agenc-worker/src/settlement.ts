@@ -1,7 +1,7 @@
 import { getBase58Encoder, type Address } from "@solana/kit";
 
 export const AGENC_PROGRAM_ID =
-  "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK" as Address;
+  "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz" as Address;
 export const DEFAULT_SETTLEMENT_SIGNATURE_SCAN_LIMIT = 20;
 
 const SETTLEMENT_INSTRUCTIONS = Object.freeze([

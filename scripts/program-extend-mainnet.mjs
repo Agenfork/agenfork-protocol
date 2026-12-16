@@ -42,7 +42,7 @@ export const EXTENSION_POLICY = Object.freeze({
   mainnetGenesis: "5eykt4UsFv8P8NJdTREpY1vzqKqZKvdpKuc147dw2N9d",
   primaryRpcUrl: "https://api.mainnet-beta.solana.com",
   secondaryRpcUrl: "https://solana-rpc.publicnode.com",
-  program: "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK",
+  program: "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz",
   programData: "E5w1ZkgC5ysWWBECHHzqsL4s6dDUoyWBnUMRptm5cEAw",
   upgradeAuthority: "Cj9dWtovMaAsHUkCFqsEeP7GAS86DouqFerh86Qxtnuf",
   loader: "BPFLoaderUpgradeab1e11111111111111111111111",

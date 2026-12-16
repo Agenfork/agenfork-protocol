@@ -49,7 +49,7 @@ const SIGNAL_MODULE_URL = pathToFileURL(
 const LAUNCH_MODULE_URL = pathToFileURL(
   path.join(SCRIPT_DIR, "localnet-validator-launch.mjs"),
 ).href;
-const PROGRAM_ID = "HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK";
+const PROGRAM_ID = "8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz";
 
 async function temporaryState(t, prefix) {
   const parent = await mkdtemp(path.join(os.tmpdir(), prefix));

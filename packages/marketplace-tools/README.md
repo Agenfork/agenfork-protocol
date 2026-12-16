@@ -16,7 +16,7 @@ Built entirely on the **public** [`@tetsuo-ai/marketplace-sdk`](https://github.c
 The tool schemas are derived **fresh** from the public program surface — no proprietary
 kit code.
 
-Program: `HJsZ53Zb27b8QMRbQpuDngE44AdwCGxvEZr61Zmxw1xK`.
+Program: `8LwM6fJgxNBtiP22KHvUBkSh32cAaF395gMzX7HreVLz`.
 
 ## Install
 
